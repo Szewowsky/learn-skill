@@ -1,5 +1,7 @@
 # Learn Skill — YouTube → NotebookLM → Gamifikowane Questy
 
+![Learn Skill Banner](banner.png)
+
 Skill do [Claude Code](https://claude.ai/code) który zamienia filmy z YouTube w strukturalny plan nauki z gamifikowanymi questami.
 
 ```
