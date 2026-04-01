@@ -10,6 +10,8 @@ YouTube → NotebookLM → Plan nauki → Quest Chain → Feedback Loop (Quiz + 
 
 ## Co to robi
 
+![Pipeline](pipeline.png)
+
 1. **Szuka filmów** na YouTube na zadany temat (filtruje po views i długości)
 2. **Tworzy notebook** w Google NotebookLM i dodaje filmy jako źródła
 3. **Generuje plan nauki** — odpytuje NotebookLM jednym z 8 promptów (plan krok po kroku, plan na X dni, trend extraction, FAQ, syntetyzator, contrarian finder)
